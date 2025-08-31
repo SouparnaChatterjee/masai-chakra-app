@@ -1,25 +1,19 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import { Container, VStack } from "@chakra-ui/react";
+import Navbar from "./components/layout/Navbar";
+import MatchFilters from "./components/matches/MatchFilters";
+import MatchList from "./components/matches/MatchList";
+import Favorites from "./components/matches/Favorites";
 
-function App() {
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Container maxW="container.xl" py={4}>
+      <VStack spacing={4} align="stretch">
+        <Navbar />
+        <MatchFilters />
+        <MatchList />
+        <Favorites />
+      </VStack>
+    </Container>
   );
 }
-
-export default App;

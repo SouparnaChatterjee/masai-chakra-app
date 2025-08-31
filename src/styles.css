@@ -1,0 +1,4 @@
+/* Keep styles minimal—Chakra handles most styling */
+html, body, #root {
+  height: 100%;
+}
